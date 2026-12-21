@@ -7,7 +7,7 @@
 - 網站：https://t508-ksvs.github.io/ai-learning-lab/
 - GitHub：https://github.com/t508-ksvs/ai-learning-lab
 - 原站：https://sites.google.com/a/ksvs.kh.edu.tw/misszhang0119
-- 收錄28筆教材：字根詞彙、文法句作、口說對話、考試準備、化工與汽車PVQC。
+- 收錄36筆教材：字根詞彙、文法句作、口語對話影片、考試準備、化工與汽車PVQC。
 - 含31–50核心字兩版，以及新發布的PVQC化學字根「講義版」「學生學習版」。
 
 功能：主題篩選、搜尋、瀏覽器本機收藏、教材詳情與來源、三種學習路徑。收藏不跨裝置同步；練習在原教材開啟。
@@ -62,3 +62,10 @@ PVQC化學教材來源：https://t508-ksvs.github.io/pvqc-chemistry-root-learnin
 ## 2026-12-07 2026PVQC化學字表分類版和考試說明入口
 
 依使用者指定，新增 https://t508-ksvs.github.io/pvqc-chem-edupaper/ 到「化工 PVQC」，名稱為「2026PVQC化學字表分類版和考試說明」，總計28筆教材。保留原教材內容與網址。
+
+## 2026-12-21 Stop Fake News with SIFT 雙版本教學影片
+
+依使用者指定，將原「口說對話」分類更名為「口語對話影片」，並新增《Stop Fake News with SIFT》雙版本 YouTube 教學影片（總計 36 筆教材）：
+
+- 雙語講解版（3:05）：https://youtu.be/KW1xDgK7F4Y
+- 全英文版（2:17）：https://youtu.be/hVQiOSv5LZ4
